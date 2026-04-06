@@ -1,60 +1,230 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Education Hub</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduCore - Learning Platform</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f7f9fc;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    font-size: 22px;
+    color: #2c3e50;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #007bff;
+}
+
+/* HERO */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #2c3e50;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #777;
+    font-size: 18px;
+}
+
+/* SUBJECT CARDS */
+.section {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card h4 {
+    margin-top: 10px;
+}
+
+/* QUESTION BOX */
+.question-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.option {
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    background: #f1f7ff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: white;
+    color: #777;
+    font-size: 14px;
+}
+
+/* BUTTON */
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+</style>
 </head>
+
 <body>
 
-    <!-- Header -->
-    <header>
-        <h1>📘 Education Hub</h1>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#subjects">Subjects</a>
-            <a href="#questions">Practice</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<header>
+    <h1>EduCore</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#practice">Practice</a>
+    </nav>
+</header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <h2>Learn Smart for UPSC & SSC</h2>
-        <p>Practice Questions | Concepts | Mock Tests</p>
-    </section>
+<section class="hero">
+    <h2>Master UPSC & SSC Smartly</h2>
+    <p>Concepts • Practice • Performance</p>
+</section>
 
-    <!-- Subjects -->
-    <section id="subjects">
-        <h2>Subjects</h2>
-        <div class="cards">
-            <div class="card">📊 Maths</div>
-            <div class="card">🧠 Reasoning</div>
-            <div class="card">📖 English</div>
+<section class="section" id="subjects">
+    <h3>Subjects</h3>
+    <div class="cards">
+        <div class="card">
+            <h2>📊</h2>
+            <h4>Mathematics</h4>
         </div>
-    </section>
-
-    <!-- Questions -->
-    <section id="questions">
-        <h2>Practice Questions</h2>
-
-        <div class="question">
-            <p><b>Q1. What is 5 + 3?</b></p>
-            <button onclick="checkAnswer(this, 'A')">A. 8</button>
-            <button onclick="checkAnswer(this, 'B')">B. 6</button>
-            <button onclick="checkAnswer(this, 'C')">C. 10</button>
-            <button onclick="checkAnswer(this, 'D')">D. 7</button>
+        <div class="card">
+            <h2>🧠</h2>
+            <h4>Reasoning</h4>
         </div>
+        <div class="card">
+            <h2>📖</h2>
+            <h4>English</h4>
+        </div>
+    </div>
+</section>
 
-        <p id="result"></p>
-    </section>
+<section class="section" id="practice">
+    <h3>Quick Practice</h3>
 
-    <!-- Footer -->
-    <footer id="contact">
-        <p>© 2026 Education Hub | Made for Students</p>
-    </footer>
+    <div class="question-box">
+        <p><b>Q. What is 12 + 8?</b></p>
 
-    <script src="script.js"></script>
+        <div class="option" onclick="check(this, true)">20</div>
+        <div class="option" onclick="check(this, false)">18</div>
+        <div class="option" onclick="check(this, false)">22</div>
+        <div class="option" onclick="check(this, false)">16</div>
+
+        <p class="result" id="result"></p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 EduCore | Designed for Competitive Exams
+</footer>
+
+<script>
+function check(element, correct) {
+    let options = document.querySelectorAll('.option');
+
+    options.forEach(opt => opt.style.background = "white");
+
+    if (correct) {
+        element.style.background = "#d4edda";
+        document.getElementById("result").innerText = "✅ Correct Answer";
+    } else {
+        element.style.background = "#f8d7da";
+        document.getElementById("result").innerText = "❌ Wrong Answer";
+    }
+}
+</script>
+
 </body>
 </html>
