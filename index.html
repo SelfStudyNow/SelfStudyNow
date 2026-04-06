@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Education Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>📘 Education Hub</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#questions">Practice</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Learn Smart for UPSC & SSC</h2>
+        <p>Practice Questions | Concepts | Mock Tests</p>
+    </section>
+
+    <!-- Subjects -->
+    <section id="subjects">
+        <h2>Subjects</h2>
+        <div class="cards">
+            <div class="card">📊 Maths</div>
+            <div class="card">🧠 Reasoning</div>
+            <div class="card">📖 English</div>
+        </div>
+    </section>
+
+    <!-- Questions -->
+    <section id="questions">
+        <h2>Practice Questions</h2>
+
+        <div class="question">
+            <p><b>Q1. What is 5 + 3?</b></p>
+            <button onclick="checkAnswer(this, 'A')">A. 8</button>
+            <button onclick="checkAnswer(this, 'B')">B. 6</button>
+            <button onclick="checkAnswer(this, 'C')">C. 10</button>
+            <button onclick="checkAnswer(this, 'D')">D. 7</button>
+        </div>
+
+        <p id="result"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2026 Education Hub | Made for Students</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
